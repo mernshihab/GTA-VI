@@ -10,11 +10,9 @@ A visually immersive website inspired by the GTA VI theme, built with modern web
 
 ## 🌐 Live
 
-- Netlify  
-[Click here to see live website](https://the-gta-vi.netlify.app/)
 - Vercel  
-[Click here to see live website](https://gta-vi-unofficial.vercel.app/)
+  [Click here to see live website](https://gta-vi-six-eta.vercel.app/)
 
 ## 🖼️ Preview
 
-![Preview](./src/assets/preview.png)  
+![Preview](./src/assets/preview.png)
